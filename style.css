@@ -1,0 +1,48 @@
+body{
+    background-color: beige;
+    margin: 20px;
+    display: flex;
+    place-items:centre ;
+    justify-content: center;
+}
+.card{
+    background-color: white;
+    stroke: black;
+    width: 400px;
+    height: fit-content;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow:0 10px 8cap rgb(19, 19, 19);
+}
+.image{
+    width: 360px;
+    height: 250px;
+    margin: 20px;
+    
+}
+.contenu{
+    margin: 20px;
+}
+.boutton{
+   background-color: yellow;
+   width: 100px;
+   height: 30px;
+   color: black;
+   font-size: medium;
+   font-family: serif;
+   font-weight: bold;
+   border-radius: 5px;
+} 
+.paragraphe{
+    color: gray;
+}
+.profile{
+    width: 30px;
+    height: 30px;
+
+}
+.profil{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
